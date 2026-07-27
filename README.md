@@ -12,12 +12,12 @@ This repository contains Python Assignment No. 4 demonstrating the use of:
 
 | File | Description |
 |------|-------------|
-| assignment5.py | Python source code |
+| assignment4.py | Python source code |
 | python.csv | CSV data file |
 
 ## Requirements
 
-- Python 3.x
+- Python 
 
 ## How to Run
 
